@@ -23,6 +23,6 @@ Componentes Reutilizáveis: Botões e cartões de vantagens estilizados para con
 
 Responsividade: O uso de max-width: 100% em imagens e layouts baseados em grid facilitam a adaptação para diferentes telas.
 
-### Demonstração do Projeto
-![Screenshot do Bikcraft](./posicionamento/img/img1.png) 
-![Screenshot do Bikcraft](./posicionamento/img/img2.png) 
+### Demonstração do Projeto!!
+https://github.com/user-attachments/assets/77ce013b-91a8-4f5f-8220-9be203ce7cbf
+
